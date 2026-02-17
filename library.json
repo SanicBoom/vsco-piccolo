@@ -1,0 +1,18 @@
+{
+  "name": "vsco-piccolo",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "VSCO 2 Community Edition by Versilian Studios",
+  "samples": {
+    "stac_piccolo_as4_staccato1": "stac/piccolo_A#4_staccato1.wav",
+    "stac_piccolo_as5_staccato1": "stac/piccolo_A#5_staccato1.wav",
+    "stac_piccolo_as6_staccato1": "stac/piccolo_A#6_staccato1.wav",
+    "stac_piccolo_g5_staccato1": "stac/piccolo_G5_staccato1.wav",
+    "stac_piccolo_g6_staccato1": "stac/piccolo_G6_staccato1.wav",
+    "sus_piccolo_c5_sustain1": "sus/piccolo_C5_sustain1.wav",
+    "sus_piccolo_c6_sustain1": "sus/piccolo_C6_sustain1.wav",
+    "sus_piccolo_g4_sustain1": "sus/piccolo_G4_sustain1.wav",
+    "sus_piccolo_g5_sustain1": "sus/piccolo_G5_sustain1.wav",
+    "sus_piccolo_g6_sustain1": "sus/piccolo_G6_sustain1.wav"
+  }
+}
