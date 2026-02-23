@@ -14,5 +14,55 @@
     "sus_piccolo_g4_sustain1": "sus/piccolo_G4_sustain1.wav",
     "sus_piccolo_g5_sustain1": "sus/piccolo_G5_sustain1.wav",
     "sus_piccolo_g6_sustain1": "sus/piccolo_G6_sustain1.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "G4",
+      "sample": "sus_piccolo_g4_sustain1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#4",
+      "sample": "stac_piccolo_as4_staccato1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "sus_piccolo_c5_sustain1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G5",
+      "sample": "stac_piccolo_g5_staccato1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#5",
+      "sample": "stac_piccolo_as5_staccato1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C6",
+      "sample": "sus_piccolo_c6_sustain1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G6",
+      "sample": "stac_piccolo_g6_staccato1",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "A#6",
+      "sample": "stac_piccolo_as6_staccato1",
+      "loVel": 0,
+      "hiVel": 127
+    }
+  ]
 }
